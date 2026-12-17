@@ -1,6 +1,6 @@
+fastapi
+uvicorn[standard]
 langgraph
-langchain-core
 langchain-groq
-typing-extensions
 python-dotenv
-ipython
+jinja2
